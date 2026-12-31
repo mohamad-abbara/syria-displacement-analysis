@@ -1,4 +1,4 @@
-# syrian-displacment-analysis
+# syrian-displacement-analysis
 Excel analysis of internal displacement in Syria, 2012-2025
 # Internal Displacement in Syria, 2012-2025
 
